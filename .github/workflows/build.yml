@@ -1,8 +1,9 @@
 name: Build ESP8266 BIN
 
 on:
-  workflow_dispatch:
   push:
+  workflow_dispatch:
+
 
 jobs:
   build:
